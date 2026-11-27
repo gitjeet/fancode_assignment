@@ -1,0 +1,13 @@
+{
+  "name": "fancode-aggregator-node",
+  "version": "1.0.0",
+  "description": "Live sports match data aggregator (push + poll providers) in zero-dependency Node.js",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 test/*.test.js",
+    "provider-a": "node scripts/provider-a.js"
+  }
+}
